@@ -1,25 +1,21 @@
-ï»¿# ê°Å¸Å½Â¬ VideosAvatar ê¢â¬â avatar falante ARCKHÉ com HeyGen
+[![arckhe-videosavatar — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-videosavatar/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# 🎬 VideosAvatar — avatar falante ARCKHÉ AI com HeyGen
 
+Ecossistema para gerar vídeos de **avatar falante** no HeyGen a partir de um roteiro de texto (9:16, 720p, voz PT-BR) e **entregar o MP4 no bot do openpcbot** (Telegram).
 
-Ecossistema para gerar vêÂ­deos de **avatar falante** no HeyGen a partir de um roteiro de texto (9:16, 720p, voz PT-BR) e **entregar o MP4 no bot do openpcbot** (Telegram).
+**Página de guia:** https://linnoff88-dev.github.io/arckhe-videosavatar/
 
-**PêÂ¡gina de guia:** https://linnoff88-dev.github.io/arckhe-/
-
-## Os dois caminhos (mesma geraêÂ§êÂ£o, billing diferente)
+## Os dois caminhos (mesma geração, billing diferente)
 
 | Caminho | Cofre que gasta | Auth | Skill do Claude Code |
 |---|---|---|---|
 | **API direta** (`POST /v3/videos`) | pool de **API** (pay-as-you-go) | API key | `heygen-cli` |
-| **MCP remoto** (`mcp.heygen.com`) | crêÂ©ditos da **assinatura** (plano) | OAuth | `heygen-mcp` |
+| **MCP remoto** (`mcp.heygen.com`) | créditos da **assinatura** (plano) | OAuth | `heygen-mcp` |
 
-Os dois usam os mesmos IDs de avatar/voz e entregam no mesmo bot. Prefira a **assinatura** (crêÂ©ditos jêÂ¡ pagos no mêÂªs); deixe a API como reserva.
+Os dois usam os mesmos IDs de avatar/voz e entregam no mesmo bot. Prefira a **assinatura** (créditos já pagos no mês); deixe a API como reserva.
 
-## Uso rêÂ¡pido (skill heygen-cli)
+## Uso rápido (skill heygen-cli)
 
 ```bash
 node ~/.claude/skills/heygen-cli/scripts/heygen.mjs --text "sua fala aqui"
@@ -27,25 +23,18 @@ node ~/.claude/skills/heygen-cli/scripts/heygen.mjs voices --lang pt   # vozes P
 node ~/.claude/skills/heygen-cli/scripts/heygen.mjs avatars            # seus perfis
 ```
 
-Defaults: 9:16 êÂ· 720p êÂ· voz PT-BR êÂ· entrega no bot. SaêÂ­da em `~/projetos/output/heygen/<slug>/`.
+Defaults: 9:16 · 720p · voz PT-BR · entrega no bot. Saída em `~/projetos/output/heygen/<slug>/`.
 
 ## Assinatura (skill heygen-mcp)
 
 ```bash
 claude mcp add --transport http heygen https://mcp.heygen.com/mcp/v1/
-# depois: /mcp ê¢â â heygen ê¢â â Authenticate (login no navegador)
+# depois: /mcp → heygen → Authenticate (login no navegador)
 ```
 
-## ConfiguraêÂ§êÂ£o
+## Configuração
 
 Tudo vem do `.env` do openpcbot: `HEYGEN_API_KEY`, `HEYGEN_AVATAR_ID_NEI`, `HEYGEN_VOICE_ID_NEI`, `TELEGRAM_BOT_TOKEN`, `ALLOWED_CHAT_ID`. **Nenhuma credencial fica neste repo.**
 
 ---
-ARCKHÉ AI êÂ· https://ARCKHÉ AI
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-videosavatar
