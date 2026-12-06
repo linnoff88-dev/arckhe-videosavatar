@@ -37,4 +37,4 @@ claude mcp add --transport http heygen https://mcp.heygen.com/mcp/v1/
 Tudo vem do `.env` do openpcbot: `HEYGEN_API_KEY`, `HEYGEN_AVATAR_ID_NEI`, `HEYGEN_VOICE_ID_NEI`, `TELEGRAM_BOT_TOKEN`, `ALLOWED_CHAT_ID`. **Nenhuma credencial fica neste repo.**
 
 ---
-ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-videosavatar
+ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-videosavatar/
